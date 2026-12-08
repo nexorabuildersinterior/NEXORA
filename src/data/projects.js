@@ -88,7 +88,7 @@ export const projectsData = [
     id: 13, 
     title: "Ergonomic Cooking Suite with Soft-Close Baskets", 
     category: "Kitchen", 
-    tagline: "100% Boiling Waterproof Marine Substrate & Acrylic Finish",
+    tagline: "100% Boiling Waterproof HDHMR Substrate & Acrylic Finish",
     image: "/images/kitchen/kitchen-13.jpeg" 
   },
 
@@ -255,7 +255,7 @@ export const projectsData = [
     id: 36, 
     title: "Compact 3-Door Bedroom Wardrobe with Loft", 
     category: "Wardrobe", 
-    tagline: "Durable PU Edge Banding & Anti-Termite Marine Substrates",
+    tagline: "Durable PU Edge Banding & Anti-Termite BWP Substrates",
     image: "/images/cupboard/wardrobe-11.jpeg" 
   },
   { 

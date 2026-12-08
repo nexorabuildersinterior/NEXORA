@@ -114,7 +114,7 @@ export default function About() {
                 onClick={() => openWhatsApp({ serviceName: "Meet With Project Lead" })}
                 className="cursor-pointer inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider bg-[#B8735C] hover:bg-[#A5624C] text-white transition-all shadow-sm"
               >
-                <span>Schedule Free Site Visit ({DISPLAY_PHONE})</span>
+                <span>Schedule Site Visit ({DISPLAY_PHONE})</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>

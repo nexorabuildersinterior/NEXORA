@@ -5,7 +5,7 @@ export const industryBrands = [
   {
     name: "Livspace",
     role: "Modular Kitchens & Turnkey Handover",
-    badge: "Former Employee & Site Experience",
+    badge: "Former Partner & Site Experience",
     experienceDetail: "Hands-on experience in German modular production, Blum fittings, and standardized 45-day residential delivery.",
     tag: "Modular Kitchen Specialist",
     icon: "🛋️"
@@ -50,13 +50,13 @@ export default function IndustryExperience({ compact = false }) {
       <div className="bg-white rounded-2xl p-6 border border-[#EAE4D9] shadow-xs">
         <div className="text-center max-w-2xl mx-auto mb-6">
           <span className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#B8735C] block">
-            Past Employee & Work Experience
+            Past Partner & Work Experience
           </span>
           <h3 className="font-serif font-bold text-lg md:text-xl text-[#221F1D]">
-            Companies & Employers We Have Worked With
+            Companies & Partners We Have Worked With
           </h3>
           <p className="text-xs text-[#6A635E] mt-1 font-light">
-            Our team brings hands-on experience as former employees and project leads from top industry giants.
+            Our team brings hands-on experience as former partners and project leads from top industry giants.
           </p>
         </div>
 
@@ -92,10 +92,10 @@ export default function IndustryExperience({ compact = false }) {
           </div>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#221F1D] tracking-tight">
-            Companies & Previous Employers <span className="font-accent text-[#B8735C]">We Have Worked With</span>
+            Companies & Previous Partners <span className="font-accent text-[#B8735C]">We Have Worked With</span>
           </h2>
           <p className="text-[#6A635E] text-xs sm:text-sm md:text-base font-light leading-relaxed max-w-2xl mx-auto">
-            Our master craftsmen, site engineers, and project leads are former employees and have extensive on-site work experience with India's top interior and construction brands:
+            Our master craftsmen, site engineers, and project leads are former partners and have extensive on-site work experience with India's top interior and construction brands:
           </p>
         </div>
 
@@ -141,7 +141,7 @@ export default function IndustryExperience({ compact = false }) {
           ))}
         </div>
 
-        {/* Credibility & Past Employee Guarantee Strip */}
+        {/* Credibility & Past Partner Guarantee Strip */}
         <div className="bg-[#FAF7F2] rounded-2xl p-4 sm:p-6 border border-[#EAE4D9] flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-white border border-[#EAE4D9] text-[#B8735C] flex items-center justify-center flex-shrink-0">

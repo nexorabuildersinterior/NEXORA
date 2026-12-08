@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Clock, ArrowUpRight } from 'lucide-react';
-import { PHONE_NUMBER, DISPLAY_PHONE, openWhatsApp } from '../utils/whatsapp';
+import { PHONE_NUMBER, DISPLAY_PHONE, SECONDARY_PHONE_NUMBER, SECONDARY_DISPLAY_PHONE, openWhatsApp } from '../utils/whatsapp';
 
 export default function Footer() {
   return (
@@ -40,10 +40,10 @@ export default function Footer() {
 
             <div className="pt-1">
               <button
-                onClick={() => openWhatsApp({ serviceName: "Free Site Visit" })}
+                onClick={() => openWhatsApp({ serviceName: "Site Visit" })}
                 className="cursor-pointer inline-flex items-center gap-1.5 text-xs text-[#B8735C] hover:text-[#A5624C] font-bold tracking-wider uppercase transition group"
               >
-                <span>Book Free Site Visit Today</span>
+                <span>Book Site Visit Today</span>
                 <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </button>
             </div>
@@ -93,6 +93,8 @@ export default function Footer() {
               <li className="hover:text-[#221F1D] transition cursor-default">Living Room Makeovers (From ₹1L)</li>
               <li className="hover:text-[#221F1D] transition cursor-default">Bespoke Master Bedrooms</li>
               <li className="hover:text-[#221F1D] transition cursor-default">Custom Cupboards & Wardrobes</li>
+              <li className="hover:text-[#221F1D] transition cursor-default">Complete Interior Design</li>
+              <li className="hover:text-[#221F1D] transition cursor-default">Building Construction from Scratch</li>
               <li className="hover:text-[#221F1D] transition cursor-default">PEB Work & Industrial Sheds</li>
             </ul>
           </div>
@@ -107,15 +109,22 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 text-[#B8735C] flex-shrink-0 mt-0.5" />
                 <span className="text-[#403B37] font-medium">Dasna Ghaziabad, Uttar Pradesh, India</span>
               </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#B8735C] flex-shrink-0" />
-                <a href={`tel:+${PHONE_NUMBER}`} className="text-[#403B37] hover:text-[#B8735C] font-semibold transition">
-                  {DISPLAY_PHONE}
-                </a>
+              <li className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-[#B8735C] flex-shrink-0 mt-0.5" />
+                <div className="flex flex-col space-y-0.5">
+                  <a href={`tel:+${PHONE_NUMBER}`} className="text-[#403B37] hover:text-[#B8735C] font-semibold transition">
+                    {DISPLAY_PHONE}
+                  </a>
+                  <a href={`tel:+${SECONDARY_PHONE_NUMBER}`} className="text-[#403B37] hover:text-[#B8735C] font-semibold transition">
+                    {SECONDARY_DISPLAY_PHONE}
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#B8735C] flex-shrink-0" />
-                <span className="text-[#403B37]">nexorabuildersinterior@gmail.com</span>
+                <a href="mailto:nexorabuildersinterior@gmail.com" className="text-[#403B37] hover:text-[#B8735C] transition break-all">
+                  nexorabuildersinterior@gmail.com
+                </a>
               </li>
               <li className="flex items-start gap-2.5 text-[#6A635E] pt-1">
                 <Clock className="w-4 h-4 text-[#B8735C] flex-shrink-0 mt-0.5" />

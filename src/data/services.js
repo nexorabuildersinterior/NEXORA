@@ -2,11 +2,12 @@ export const servicesData = [
   {
     id: "modular-kitchen",
     title: "Modular Kitchen Design",
-    subtitle: "Precision German Hardware & High-End Acrylic Finishes",
+    subtitle: "Precision German Hardware, Merino & Century Laminates",
     priceStarting: "₹1,99,000 Onwards",
-    description: "Ergonomic, anti-termite and boiling waterproof modular kitchens tailored with quartz stone, soft-close Blum / Hettich hinges, smart pantry units, and ambient under-cabinet LED profiles.",
+    description: "Ergonomic, anti-termite and boiling waterproof modular kitchens crafted with HDHMR boards, Merino & Century Laminates, quartz stone, soft-close Blum / Hettich hinges, smart pantry units, and ambient under-cabinet LED profiles.",
     highlights: [
-      "Marine Grade HDHMR Substrates",
+      "Boiling Waterproof HDHMR Substrates",
+      "Merino & Century Laminates Finishes",
       "Soft-Close Blum / Hettich Hydraulic Hardware",
       "Custom Island & Breakfast Counter Options",
       "Special Package starting from ₹1,99,000"
@@ -74,22 +75,52 @@ export const servicesData = [
     image: "/images/peb/peb-1.jpg",
     turnaround: "As Per Project Scale",
   },
+  {
+    id: "interior-design",
+    title: "Interior Design",
+    subtitle: "Complete Residential & Commercial Turnkey Interiors",
+    priceStarting: "1 BHK ₹1.5L • 2 BHK ₹2.5L",
+    description: "End-to-end architectural interior design from 3D spatial concept and material curation to turnkey execution—covering Gyproc false ceilings, cove lighting, wall paneling, painting, flooring, and custom modular furnishings.",
+    highlights: [
+      "3D Spatial Planning & Photorealistic Visualization",
+      "Gyproc False Ceilings & Concealed Cove Lighting",
+      "Saint-Gobain Glass, Fluted Louvers & Wall Paneling",
+      "Complete 1 BHK (₹1.5L+) & 2 BHK (₹2.5L+) Packages"
+    ],
+    image: "/images/interior/interior-5.jpeg",
+    turnaround: "30-45 Days",
+  },
+  {
+    id: "building-construction",
+    title: "Complete Building Construction from Scratch",
+    subtitle: "Ground-Up Civil, Structural & Turnkey Execution",
+    priceStarting: "Custom Per Sq.Ft Quote",
+    description: "End-to-end residential and commercial building construction from bare plot to key handover—covering soil testing, architectural blueprints, RCC foundation and framing, brick masonry, MEP plumbing/electrical, waterproofing, and exterior elevation.",
+    highlights: [
+      "Architectural Floor Plans, 3D Elevation & Structural Design",
+      "RCC Foundation, Column Framing & Earthquake-Resistant Civil Work",
+      "Complete Brick Masonry, Plastering, Plumbing & Electrical",
+      "Exterior Facade, Waterproofing & Turnkey Handover"
+    ],
+    image: "/images/construction/building-construction.jpg",
+    turnaround: "As Per Project Scale",
+  },
 ];
 
 export const packagesData = [
   {
     id: "modular-kitchen-pkg",
     title: "Modular Kitchen Design",
-    tagline: "German Hardware & Waterproof HDHMR",
+    tagline: "German Hardware, Merino & Century Laminates",
     price: "₹1,99,000",
     priceSuffix: "से शुरू (Onwards)",
     features: [
-      "BWP Marine / HDHMR Water & Borer Proof Cabinets",
+      "BWP / HDHMR Water & Borer Proof Cabinets",
       "Blum / Hettich Soft-Close Drawers & Tandem Boxes",
       "Upper Wall Cabinets with Tinted Profile Glass",
       "Under-Cabinet LED Lighting & Chimney Provision",
-      "Durable Anti-Scratch Acrylic / High-Gloss Finish",
-      "10-Year Warranty & Free On-Site Measurement",
+      "Merino & Century Laminates / Anti-Scratch Acrylic Finish",
+      "10-Year Warranty & On-Site Measurement",
     ],
     popular: true,
     badge: "Kitchen Specialist",
@@ -107,7 +138,7 @@ export const packagesData = [
       "Ceiling Cove Lighting & Spot Accentuation",
       "Modern Floating Display Shelves",
       "Fast 15-Day Installation",
-      "Free Site Visit & 3D Visualization",
+      "Site Visit & 3D Visualization",
     ],
     popular: false,
     badge: "Fast Handover",
@@ -125,7 +156,7 @@ export const packagesData = [
       "Concealed Bedside Sconces & Strip Lighting",
       "Integrated Floating Dressing Table & Mirror",
       "Premium Textured Laminates / PU Finish",
-      "Free In-Home Measurement & 3D Renders",
+      "In-Home Measurement & 3D Renders",
     ],
     popular: false,
     badge: "Complete Suite",

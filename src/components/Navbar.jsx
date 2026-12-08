@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ArrowRight, Phone } from 'lucide-react';
-import { openWhatsApp, PHONE_NUMBER, DISPLAY_PHONE } from '../utils/whatsapp';
+import { openWhatsApp, PHONE_NUMBER, DISPLAY_PHONE, SECONDARY_PHONE_NUMBER, SECONDARY_DISPLAY_PHONE } from '../utils/whatsapp';
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -91,10 +91,10 @@ export default function Navbar() {
             </a>
 
             <button
-              onClick={() => openWhatsApp({ serviceName: "Free Site Visit" })}
+              onClick={() => openWhatsApp({ serviceName: "Site Visit" })}
               className="cursor-pointer inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold tracking-wide uppercase bg-[#B8735C] hover:bg-[#A5624C] text-white active:scale-95 transition-all duration-200 shadow-sm"
             >
-              <span>Free Site Visit</span>
+              <span>Site Visit</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
 
@@ -140,11 +140,18 @@ export default function Navbar() {
               <Phone className="w-4 h-4 text-[#B8735C]" />
               <span>Call {DISPLAY_PHONE}</span>
             </a>
+            <a
+              href={`tel:+${SECONDARY_PHONE_NUMBER}`}
+              className="flex items-center justify-center gap-2 py-2.5 text-xs font-semibold text-[#221F1D] border border-[#EAE4D9] rounded-xl bg-white"
+            >
+              <Phone className="w-4 h-4 text-[#B8735C]" />
+              <span>Call {SECONDARY_DISPLAY_PHONE}</span>
+            </a>
             <button
               onClick={() => openWhatsApp({ serviceName: "Mobile Menu Consultation" })}
               className="w-full flex items-center justify-center gap-2 py-3 rounded-xl text-xs font-bold tracking-wide uppercase bg-[#B8735C] text-white shadow-sm cursor-pointer"
             >
-              <span>Book Free Site Visit</span>
+              <span>Book Site Visit</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>

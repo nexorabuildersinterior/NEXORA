@@ -12,7 +12,7 @@ export default function Services() {
     { 
       num: "01", 
       icon: Compass,
-      title: 'Free Site Visit & Spatial Audit', 
+      title: 'Site Visit & Spatial Audit', 
       desc: 'Our lead architect visits your site, takes laser measurements, and discusses your vision and spatial lifestyle needs.' 
     },
     { 
@@ -30,7 +30,7 @@ export default function Services() {
   ];
 
   const materialHighlights = [
-    { title: "HDHMR & Marine Grade Ply", desc: "100% boiling water-proof and anti-termite core substrates for lifetime durability." },
+    { title: "HDHMR, Merino & Century Laminates", desc: "100% boiling water-proof and anti-termite HDHMR core substrates paired with authentic Merino and Century Laminates." },
     { title: "Blum & Hettich Hardware", desc: "Hydraulic soft-close hinges, tandem pull-outs, and heavy-duty concealed drawer slides." },
     { title: "Saint-Gobain Glass & Mirrors", desc: "Premium architectural tinted glass, fluted acoustic panels, and anti-glare mirrors." },
     { title: "Gyproc False Ceilings", desc: "Crack-resistant gypsum ceilings, ambient perimeter cove lighting, and thermal insulation." },
@@ -39,21 +39,21 @@ export default function Services() {
   return (
     <div className="py-12 md:py-20 bg-[#FAF7F2] min-h-screen transition-opacity duration-500 ease-out">
       <Helmet>
-        <title>Interior Services & PEB Work | Nexora Builders and Interior</title>
-        <meta name="description" content="Bespoke modular kitchens, custom wardrobes, living lounges, bedroom designs, and Pre-Engineered Building (PEB) work in Dasna, Ghaziabad & NCR." />
+        <title>Interior Design, Construction & PEB Services | Nexora Builders and Interior</title>
+        <meta name="description" content="Complete interior design, ground-up building construction from scratch, modular kitchens with Merino & Century Laminates, custom wardrobes, and Pre-Engineered Building (PEB) work in Dasna, Ghaziabad & NCR." />
       </Helmet>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 md:space-y-24">
         {/* Header */}
         <div className="max-w-3xl space-y-2">
           <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#B8735C] block">
-            Residential & Industrial Offerings
+            Residential, Commercial & Industrial Offerings
           </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#221F1D] tracking-tight">
             Our Services & <span className="font-accent text-[#B8735C]">Specializations</span>
           </h1>
           <p className="text-[#6A635E] text-sm md:text-base font-light leading-relaxed">
-            From bespoke modular kitchens and luxury living rooms to heavy pre-engineered industrial steel buildings (PEB), we deliver uncompromising engineering and aesthetics.
+            From bespoke modular kitchens, turnkey interior design, and complete ground-up building construction from scratch to heavy pre-engineered industrial steel buildings (PEB), we deliver uncompromising engineering and aesthetics.
           </p>
         </div>
 
@@ -121,7 +121,7 @@ export default function Services() {
               onClick={() => openWhatsApp({ serviceName: "Execution Process Inquiry" })}
               className="text-[#B8735C] hover:underline uppercase tracking-wider font-semibold flex items-center gap-1 cursor-pointer"
             >
-              <span>Book your Free Site Visit with our team</span> &rarr;
+              <span>Book your Site Visit with our team</span> &rarr;
             </button>
           </div>
         </div>

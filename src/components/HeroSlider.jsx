@@ -16,7 +16,7 @@ export default function HeroSlider() {
       accentTitle: "Live Better",
       subtitle: "Bespoke modular kitchens, designer living lounges, master bedrooms, and complete turnkey interior execution in Dasna, Ghaziabad & NCR.",
       image: "/images/livingroom/living-8.jpeg",
-      cta: "Book Free Site Visit",
+      cta: "Book Site Visit",
       tag: "5 Star Client Satisfaction",
       highlight: "1 BHK from ₹1.5L • 2 BHK from ₹2.5L"
     },

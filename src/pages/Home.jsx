@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import HeroSlider from '../components/HeroSlider';
 import ProjectCard from '../components/ProjectCard';
 import { projectsData } from '../data/projects';
-import { openWhatsApp, DISPLAY_PHONE, PHONE_NUMBER } from '../utils/whatsapp';
+import { openWhatsApp, DISPLAY_PHONE, PHONE_NUMBER, SECONDARY_DISPLAY_PHONE } from '../utils/whatsapp';
 
 export default function Home() {
   // 6 curated featured projects across categories for the homepage teaser
@@ -271,7 +271,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 7. Book Free Site Visit Banner (Single Authority Place for Studio & Contact) */}
+      {/* 7. Book Site Visit Banner (Single Authority Place for Studio & Contact) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#221F1D] via-[#2D2824] to-[#1C1A18] text-white p-8 sm:p-12 border border-[#D4AF37]/30 shadow-2xl">
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
@@ -282,7 +282,7 @@ export default function Home() {
               </div>
 
               <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">
-                Book Your <span className="text-[#D4AF37]">Free Site Visit</span> Today!
+                Book Your <span className="text-[#D4AF37]">Site Visit</span> Today!
               </h3>
               
               <p className="text-stone-300 text-xs sm:text-sm font-light leading-relaxed">
@@ -292,13 +292,13 @@ export default function Home() {
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs text-stone-300 pt-1">
                 <span>📍 Studio: Dasna Ghaziabad, Uttar Pradesh, India</span>
                 <span>•</span>
-                <span>📞 {DISPLAY_PHONE}</span>
+                <span>📞 {DISPLAY_PHONE} / {SECONDARY_DISPLAY_PHONE}</span>
               </div>
             </div>
 
             <div className="flex-shrink-0 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
               <button
-                onClick={() => openWhatsApp({ serviceName: "Free Site Visit Booking" })}
+                onClick={() => openWhatsApp({ serviceName: "Site Visit Booking" })}
                 className="cursor-pointer px-8 py-3.5 rounded-full font-bold text-xs uppercase tracking-wider bg-[#25D366] hover:bg-[#20ba59] text-white active:scale-95 transition-all shadow-md flex items-center justify-center gap-2"
               >
                 <MessageCircle className="w-4 h-4 fill-current" />

@@ -19,10 +19,10 @@ export default function ContactForm() {
           Complimentary Consultation
         </span>
         <h3 className="font-serif text-2xl font-bold text-[#221F1D]">
-          Book a <span className="font-accent text-[#B8735C]">Free Site Visit</span>
+          Book a <span className="font-accent text-[#B8735C]">Site Visit</span>
         </h3>
         <p className="text-[#6A635E] text-xs sm:text-sm font-light">
-          Share your requirements for a free 3D design concept and itemized BOQ estimate.
+          Share your requirements for a 3D design concept and itemized BOQ estimate.
         </p>
       </div>
 
@@ -88,7 +88,8 @@ export default function ContactForm() {
             <option value="Bespoke Bedroom Design">Bespoke Bedroom Design</option>
             <option value="Custom Cupboards & Wardrobes">Custom Cupboards & Wardrobes</option>
             <option value="PEB Work (Pre-Engineered Buildings & Sheds)">PEB Work (Pre-Engineered Buildings & Sheds)</option>
-            <option value="Complete Home Interior Renovation">Complete Home Interior Renovation</option>
+            <option value="Interior Design (1 BHK / 2 BHK / Full Home)">Interior Design (1 BHK / 2 BHK / Full Home)</option>
+            <option value="Complete Building Construction from Scratch">Complete Building Construction from Scratch</option>
           </select>
           {errors.service && <p className="text-red-500 text-xs mt-1">{errors.service.message}</p>}
         </div>
@@ -122,7 +123,7 @@ export default function ContactForm() {
         {/* Trust micro-badges */}
         <div className="pt-3 border-t border-[#F0EAE1] flex items-center justify-between text-[11px] text-[#7A736E]">
           <span className="flex items-center gap-1">
-            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" /> Free Site Measurement
+            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" /> On-Site Measurement
           </span>
           <span className="flex items-center gap-1">
             <ShieldCheck className="w-3.5 h-3.5 text-[#B8735C]" /> 100% Confidential

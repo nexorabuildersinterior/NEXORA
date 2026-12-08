@@ -90,7 +90,7 @@ export default function Portfolio() {
             Inspired by One of Our <span className="font-accent text-[#B8735C]">Designs</span>?
           </h3>
           <p className="text-[#6A635E] text-xs sm:text-sm max-w-xl mx-auto font-light leading-relaxed">
-            Every space we execute is customized to your exact floor plan, lifestyle, and budget. Contact our design team for a free site visit and 3D concept.
+            Every space we execute is customized to your exact floor plan, lifestyle, and budget. Contact our design team for a site visit and 3D concept.
           </p>
           <button
             onClick={() => openWhatsApp({ serviceName: `Portfolio Inquiry - ${activeCategory}` })}

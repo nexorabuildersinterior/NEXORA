@@ -2,14 +2,14 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { MapPin, Phone, Mail, Clock, Sparkles } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
-import { PHONE_NUMBER, DISPLAY_PHONE } from '../utils/whatsapp';
+import { PHONE_NUMBER, DISPLAY_PHONE, SECONDARY_PHONE_NUMBER, SECONDARY_DISPLAY_PHONE } from '../utils/whatsapp';
 
 export default function Contact() {
   return (
     <div className="py-12 md:py-20 bg-[#FAF7F2] min-h-screen">
       <Helmet>
-        <title>Contact Studio & Book Free Site Visit | Nexora Builders and Interior</title>
-        <meta name="description" content="Visit Nexora Builders and Interior studio in Dasna, Ghaziabad, Uttar Pradesh or call +91 99588 10865 for an on-site design consultation and free 3D estimate." />
+        <title>Contact Studio & Book Site Visit | Nexora Builders and Interior</title>
+        <meta name="description" content="Visit Nexora Builders and Interior studio in Dasna, Ghaziabad, Uttar Pradesh or call +91 99588 10865 / +91 99104 80575 for an on-site design consultation and 3D estimate." />
       </Helmet>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
@@ -44,6 +44,12 @@ export default function Contact() {
                   >
                     {DISPLAY_PHONE}
                   </a>
+                  <a 
+                    href={`tel:+${SECONDARY_PHONE_NUMBER}`} 
+                    className="text-[#B8735C] text-sm font-bold hover:underline block mt-0.5"
+                  >
+                    {SECONDARY_DISPLAY_PHONE}
+                  </a>
                   <p className="text-[11px] text-[#8C847E] mt-1 font-light">Available Mon–Sat: 10 AM – 7:30 PM</p>
                 </div>
               </div>
@@ -56,10 +62,10 @@ export default function Contact() {
                 <div>
                   <h3 className="font-serif font-bold text-[#221F1D] text-base">Inquiry Desk</h3>
                   <a 
-                    href="mailto:contact@nexorabuilders.com" 
-                    className="text-[#6A635E] text-sm hover:text-[#B8735C] transition-colors block mt-1 font-medium"
+                    href="mailto:nexorabuildersinterior@gmail.com" 
+                    className="text-[#6A635E] text-sm hover:text-[#B8735C] transition-colors block mt-1 font-medium break-all"
                   >
-                    contact@nexorabuilders.com
+                    nexorabuildersinterior@gmail.com
                   </a>
                   <p className="text-[11px] text-[#8C847E] mt-1 font-light">Fast WhatsApp response guaranteed</p>
                 </div>
@@ -83,7 +89,7 @@ export default function Contact() {
                     Serving Dasna, Ghaziabad, Hapur, Noida, Greater Noida, and the entire Delhi-NCR region.
                   </p>
                   <p className="text-[#8C847E] text-xs font-light">
-                    (Free parking on site • Consultations available by appointment)
+                    (On-site parking available • Consultations by appointment)
                   </p>
                 </div>
               </div>

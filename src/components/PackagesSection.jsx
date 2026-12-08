@@ -1,7 +1,7 @@
 import React from 'react';
 import { Check, ArrowRight, Sparkles, Phone, MessageCircle, Star } from 'lucide-react';
 import { packagesData } from '../data/services';
-import { openWhatsApp, DISPLAY_PHONE } from '../utils/whatsapp';
+import { openWhatsApp, DISPLAY_PHONE, SECONDARY_DISPLAY_PHONE } from '../utils/whatsapp';
 
 export default function PackagesSection() {
   return (
@@ -103,7 +103,7 @@ export default function PackagesSection() {
                       : 'bg-[#FAF7F2] hover:bg-[#221F1D] text-[#221F1D] hover:text-white border border-[#EAE4D9]'
                   }`}
                 >
-                  <span>Book Free Site Visit</span>
+                  <span>Book Site Visit</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -113,7 +113,7 @@ export default function PackagesSection() {
         ))}
       </div>
 
-      {/* Free Site Visit Studio Banner */}
+      {/* Site Visit Studio Banner */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#221F1D] via-[#2D2824] to-[#1C1A18] text-white p-6 sm:p-8 md:p-10 border border-[#D4AF37]/30 shadow-xl">
         <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-6">
           <div className="space-y-3 text-center lg:text-left max-w-2xl">
@@ -123,7 +123,7 @@ export default function PackagesSection() {
             </div>
 
             <h3 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight">
-              Book Your <span className="text-[#D4AF37]">Free Site Visit</span> Today!
+              Book Your <span className="text-[#D4AF37]">Site Visit</span> Today!
             </h3>
             
             <p className="text-stone-300 text-xs sm:text-sm font-light leading-relaxed">
@@ -133,13 +133,13 @@ export default function PackagesSection() {
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs text-stone-300 pt-1">
               <span>📍 Studio: Dasna Ghaziabad, Uttar Pradesh, India</span>
               <span>•</span>
-              <span>📞 {DISPLAY_PHONE}</span>
+              <span>📞 {DISPLAY_PHONE} / {SECONDARY_DISPLAY_PHONE}</span>
             </div>
           </div>
 
           <div className="flex-shrink-0 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
             <button
-              onClick={() => openWhatsApp({ serviceName: "Free Site Visit Booking" })}
+              onClick={() => openWhatsApp({ serviceName: "Site Visit Booking" })}
               className="cursor-pointer px-7 py-3.5 rounded-full font-bold text-xs uppercase tracking-wider bg-[#25D366] hover:bg-[#20ba59] text-white active:scale-95 transition-all shadow-md flex items-center justify-center gap-2"
             >
               <MessageCircle className="w-4 h-4 fill-current" />
